@@ -1,0 +1,20 @@
+# Backend
+backend/target/
+*.class
+*.jar
+
+# Frontend
+ui/node_modules/
+ui/dist/
+ui/.angular/
+ui/coverage/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
